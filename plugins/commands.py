@@ -393,7 +393,7 @@ async def start(client, message):
                     InlineKeyboardButton(text="♻️ ᴄʟɪᴄᴋ ʜᴇʀᴇ ᴛᴏ ᴠᴇʀɪꜰʏ ♻️", url=verify)
                ],[ 
                     InlineKeyboardButton(text="📸ʜᴏᴡ ᴛᴏ ᴠᴇʀɪꜰʏ ᴠɪᴅᴇᴏ📸", url=howtodownload),
-
+                    InlineKeyboardButton(text="💎 ʙᴜʏ ᴘʀᴇᴍɪᴜᴍ", callback_data="premium_info")
             ]]
                 reply_markup=InlineKeyboardMarkup(buttons)
                 if await db.user_verified(user_id): 
